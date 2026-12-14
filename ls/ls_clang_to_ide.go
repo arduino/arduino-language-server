@@ -321,10 +321,7 @@ func (ls *INOLanguageServer) clang2IdeLocation(logger jsonrpc.FunctionLogger, cl
 }
 
 func (ls *INOLanguageServer) clang2IdeSymbolTags(_ jsonrpc.FunctionLogger, clangSymbolTags []lsp.SymbolTag) []lsp.SymbolTag {
-	if len(clangSymbolTags) == 0 || clangSymbolTags == nil {
-		return clangSymbolTags
-	}
-	panic("not implemented")
+	return clangSymbolTags
 }
 
 func (ls *INOLanguageServer) clang2IdeSymbolsInformation(logger jsonrpc.FunctionLogger, clangSymbolsInformation []lsp.SymbolInformation) []lsp.SymbolInformation {
